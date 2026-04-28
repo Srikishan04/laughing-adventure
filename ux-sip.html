@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sip It Case Study | UX Design</title>
+  <link rel="icon" type="image/png" href="assets/images/logo 2.png">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #050505;
+      overflow-x: hidden;
+    }
+
+    .case-study-container {
+      width: 100vw;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .case-study-img, .case-study-video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .sticky-back-btn {
+      position: fixed;
+      top: 32px;
+      left: 32px;
+      z-index: 100;
+      background: rgba(5, 5, 5, 0.7);
+      backdrop-filter: blur(10px);
+      padding: 16px 32px;
+      border-radius: 40px;
+      color: var(--green-500);
+      text-decoration: none;
+      font-family: var(--font-primary);
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      transition: all 0.3s cubic-bezier(0.2, 1, 0.3, 1);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      mix-blend-mode: difference;
+    }
+
+    .sticky-back-btn:hover {
+      transform: translateX(-8px);
+      background: rgba(255, 42, 42, 0.1);
+      /* Subtle red hint */
+      color: var(--red-500);
+    }
+
+    @media (max-width: 768px) {
+      .sticky-back-btn {
+        top: 16px;
+        left: 16px;
+        padding: 12px 20px;
+        font-size: 14px;
+        mix-blend-mode: normal;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Cursor Elements -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-aura" id="cursor-aura"><span class="cursor-text"></span></div>
+
+  <!-- Escapement -->
+  <a href="ux.html" class="sticky-back-btn hover-target">&larr; BACK TO UX HUB</a>
+
+  <!-- Full-Bleed Canvas -->
+  <main class="case-study-container">
+    <video controls autoplay muted loop playsinline class="case-study-video gs-reveal" id="susco-ad-video">
+      <source src="assets/images/ux/suscoAD.mp4" type="video/mp4">
+    </video>
+    <img src="assets/images/ux/ssip-it.jpg" alt="Sip It UX Case Study full workflow"
+      class="case-study-img gs-reveal delay-1">
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+  <script>
+    // Auto pause video when scrolled out of view
+    const video = document.getElementById('susco-ad-video');
+    if (video) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) {
+            video.pause();
+          } else {
+            video.play().catch(e => console.log('Autoplay prevented', e));
+          }
+        });
+      }, { threshold: 0.1 });
+      observer.observe(video);
+    }
+  </script>
+</body>
+
+</html>

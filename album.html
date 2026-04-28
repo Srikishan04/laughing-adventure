@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Album | Srikishan Portfolio</title>
+  <link rel="icon" type="image/png" href="assets/images/logo 2.png">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Base BG patterns -->
+  <div
+    style="position: fixed; inset: 0; z-index: -2; pointer-events: none; background-image: linear-gradient(rgba(37, 255, 106, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 255, 106, 0.05) 1px, transparent 1px); background-size: 60px 60px;">
+  </div>
+  <div class="interactive-bg" id="interactive-bg"></div>
+
+  <!-- Cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-aura" id="cursor-aura"><span class="cursor-text"></span></div>
+
+  <nav class="global-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo hover-target hover-name"
+        style="font-size: 24px; text-decoration: none;">&larr; BACK TO HOME</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="gallery-page-container">
+
+      <div class="gallery-watermark gs-reveal">GALLERY</div>
+
+      <div class="swipe-overlay">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 8l4 4-4 4" />
+          <path d="M3 12h18" />
+          <path d="M7 8l-4 4 4 4" />
+        </svg>
+        <span>SWIPE TO VIEW</span>
+      </div>
+
+      <div class="carousel-wrapper hover-target" data-cursor="DRAG">
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">01</span> Kaziranga</h2>
+          <img src="assets/images/album/01.kaziranga.jpeg" alt="Kaziranga">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">02</span> Ghamusa</h2>
+          <img src="assets/images/album/02.ghamusa.jpg" alt="Ghamusa">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">03</span> Shillong</h2>
+          <img src="assets/images/album/03.shillong.jpg" alt="Shillong">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">04</span> Rise</h2>
+          <img src="assets/images/album/04.rise.jpg" alt="Rise">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">05</span> Still</h2>
+          <img src="assets/images/album/05.still.jpeg" alt="Still">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">06</span> Green</h2>
+          <img src="assets/images/album/06.green.jpeg" alt="Green">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">07</span> mist</h2>
+          <img src="assets/images/album/07.Into the mist.jpeg" alt="Into the mist">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">08</span> In air</h2>
+          <img src="assets/images/album/08.In air.jpeg" alt="In air">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">09</span> Waiting</h2>
+          <img src="assets/images/album/09. waiting.jpg" alt="Waiting">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">10</span> Beach</h2>
+          <img src="assets/images/album/10.beach.jpeg" alt="Beach">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">11</span> Clouds</h2>
+          <img src="assets/images/album/11.clouds.jpeg" alt="Clouds">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">12</span> Stars</h2>
+          <img src="assets/images/album/12.stars.jpeg" alt="Stars">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">13</span> Ride</h2>
+          <img src="assets/images/album/13.ride.jpg" alt="Ride">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">14</span> Peace</h2>
+          <img src="assets/images/album/IMG_1700.jpg" alt="View">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">15</span> Portrait</h2>
+          <img src="assets/images/album/IMG_7380.JPG.jpeg" alt="Portrait">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">16</span> Canvas</h2>
+          <img src="assets/images/artworks/20230319_101456.jpg" alt="Artwork 1">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">17</span> Sketch</h2>
+          <img src="assets/images/artworks/IMG_9666-1.jpg" alt="Artwork 2">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">18</span> Line</h2>
+          <img src="assets/images/artworks/IMG_9667.jpg" alt="Artwork 3">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">19</span> Shade</h2>
+          <img src="assets/images/artworks/IMG_9668.jpg" alt="Artwork 4">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">20</span> Form</h2>
+          <img src="assets/images/artworks/IMG_9671.jpg" alt="Artwork 5">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">21</span> Vision</h2>
+          <img src="assets/images/artworks/IMG_9672.jpg" alt="Artwork 6">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">22</span> Draft</h2>
+          <img src="assets/images/artworks/IMG_9675.jpg" alt="Artwork 7">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">23</span> Stroke</h2>
+          <img src="assets/images/artworks/IMG_9679.jpg" alt="Artwork 8">
+        </div>
+
+        <div class="carousel-slide">
+          <h2 class="slide-title"><span class="slide-num">24</span> Base</h2>
+          <img src="assets/images/artworks/IMG_9689.jpg" alt="Artwork 9">
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Base Animations instead of GSAP -->
+  <style>
+    .gallery-watermark {
+      animation: fadeSlideUp 1s ease-out forwards;
+    }
+
+    .carousel-slide {
+      opacity: 0;
+      animation: fadeSlideUp 0.8s ease-out forwards;
+    }
+
+    .carousel-slide:nth-child(2) {
+      animation-delay: 0.1s;
+    }
+
+    .carousel-slide:nth-child(3) {
+      animation-delay: 0.2s;
+    }
+
+    .carousel-slide:nth-child(4) {
+      animation-delay: 0.3s;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Editing | Srikishan Portfolio</title>
+  <link rel="icon" type="image/png" href="assets/images/logo 2.png">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .video-page-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      padding-top: 80px;
+      padding-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 90%;
+      max-width: 1200px;
+      padding: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      max-height: 55vh;
+    }
+
+    .video-ring-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .video-description {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .video-description h1 {
+      font-size: clamp(24px, 4vw, 36px);
+      margin-bottom: 8px;
+      color: var(--green-600);
+      background: linear-gradient(90deg, var(--green-500), var(--green-800));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .video-description p {
+      font-size: 16px;
+      color: var(--green-700);
+      line-height: 1.6;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .video-wrapper {
+      animation: fadeSlideUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    }
+
+    .video-description {
+      opacity: 0;
+      animation: fadeSlideUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s forwards;
+      background: rgba(10, 10, 10, 0.6);
+      padding: 16px 32px;
+      border: 1px solid rgba(37, 255, 106, 0.2);
+      border-radius: 8px;
+      backdrop-filter: blur(10px);
+      width: 90%;
+      max-width: 1000px;
+      margin: 0 auto;
+      transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .video-description:hover {
+      transform: translateY(-8px) scale(1.02);
+      border-color: rgba(37, 255, 106, 0.8);
+      box-shadow: 0 15px 40px rgba(37, 255, 106, 0.15);
+      background: rgba(15, 15, 15, 0.8);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Core Base Grid Pattern -->
+  <div
+    style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -2; pointer-events: none; background-image: linear-gradient(rgba(37, 255, 106, 0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 255, 106, 0.15) 1px, transparent 1px); background-size: 60px 60px;">
+  </div>
+
+  <!-- Interactive Pattern Background -->
+  <div class="interactive-bg" id="interactive-bg"></div>
+
+  <!-- Custom Cursor Elements -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-aura" id="cursor-aura"><span class="cursor-text"></span></div>
+
+  <nav class="global-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo hover-target hover-name"
+        style="font-size: 24px; text-decoration: none;">&larr; BACK TO HOME</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="video-page-container">
+
+      <div class="video-wrapper hover-target" data-cursor="WATCH">
+        <svg class="video-ring-svg" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="100%" height="100%" rx="8" fill="none" class="dashed-rect" />
+        </svg>
+        <video src="assets/video/video_editing_portfolio.mp4" controls autoplay loop muted
+          style="max-width: 100%; max-height: 55vh; width: auto; height: auto; object-fit: contain; border-radius: 4px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);"></video>
+      </div>
+
+      <div class="video-description hover-target">
+        <h1>A glimpse of my work.</h1>
+        <p style="color: var(--green-600); font-size: 18px; margin-bottom: 8px; font-weight: 500;">Raw Cuts & Cinematic
+          Pacing</p>
+        <p>A high-energy dive into my editing room. From heavy glitch aesthetics and typography integration to seamless
+          shot pacing, this is where raw footage gets broken down and built back up entirely.</p>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+  <script src="main.js"></script>
+
+</body>
+
+</html>
